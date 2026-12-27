@@ -1,0 +1,24 @@
+{
+  "packageName": "com.souvik.mario",
+  "versionCode": 2,
+  "versionName": "2.0.0",
+  "channel": "stable",
+  "mandatory": false,
+  "minSupportedVersionCode": 1,
+  "releaseNotes": [
+    "12-stage WB-31 Contai & Bengal campaign with shuffled biome pool",
+    "Hybrid handcrafted-chunk maps with verified transitions and secrets",
+    "Fixed-step 60Hz physics, variable jump, coyote time, jump buffer, and 5 platform types",
+    "Unified Attack / Defense / Movement ability slots and EncounterRules",
+    "3-Phase Boss Dimma (stages 3, 6, 9, 12), Mom & Dad escape, and New Game Plus",
+    "Wallet + Bank Rupee economy, checkpoints, souvenirs, medals, and offline achievements",
+    "Touch, Keyboard, and Bluetooth Gamepad support + 4-channel Audio Mixer",
+    "Practice Mode (7 drills) and atomic CRC32 backed-up save persistence",
+    "Free GitHub Pages HTTPS updater with SHA-256 and signing certificate verification"
+  ],
+  "apkUrl": "https://github.com/godsurajit/super-souvik-mario-updates/releases/download/v2.0.0/Super-Souvik-Mario-v2.0.0.apk",
+  "fileSizeBytes": 13763293,
+  "sha256": "2d913df48a49898417d712fbbaca3a442fa03519200d8b439e4c777d29dc45d3",
+  "signerCertificateSha256": "8370ab94e7c6a7d96abbfab96e28c15eba2818772dd91ca599334659d55456af",
+  "publishedAt": "2026-12-28"
+}
