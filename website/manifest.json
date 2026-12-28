@@ -1,21 +1,20 @@
 {
   "packageName": "com.souvik.mario",
-  "versionCode": 3,
-  "versionName": "2.1.0",
+  "versionCode": 4,
+  "versionName": "2.2.0",
   "channel": "stable",
   "mandatory": false,
   "minSupportedVersionCode": 1,
   "releaseNotes": [
-    "Articulated cartoon human character rigs (neck, torso, elbows, hands, knees, shoes) with 15 animation states",
-    "Redesigned hanging Lebu-Lonka hazard (yellow lemon, red chillies, black thread, overhead wire, gentle sway)",
-    "New 10-state SuvenduController + generic StuckDetector (fixes stuck parachute, wall stall & repeat captures)",
-    "Explicit v2 vehicle rule: keeps stage unchanged, resets to stage start, rerolls biome, 20% wallet penalty",
-    "Editable Birthday Calendar with leap-year Feb 29 safety, zero-cost Preview, and safe Reset Defaults",
-    "Futuristic 2090 dark obsidian/cyan/violet/amber UI + Reduced Motion + hidden Developer Diagnostics"
+    "FIXED: In-game INSTALL NOW button now opens Android's system install prompt (InstallResultReceiver + FileProvider fallback)",
+    "Install runs on background thread and auto-refreshes unknown-apps permission on return",
+    "Streamlined Settings into 5 clear sections and removed duplicate/cluttered options",
+    "Balanced gameplay: starting wallet ₹150, friend max theft ₹60, Suvendu theft 25%, jump -745, 1.05s hit protection, smarter low-HP Fruity drops",
+    "Fixed DefaultLocale & AutoboxingState lint warnings (0 errors, fewer warnings)"
   ],
-  "apkUrl": "https://github.com/godsurajit/super-souvik-mario-updates/releases/download/v2.1.0/Super-Souvik-Mario-v2.1.0.apk",
-  "fileSizeBytes": 13757051,
-  "sha256": "616ea340ffce4920b7f20a586f57698907b78d28f55f4e6daa5372cb5669e52c",
+  "apkUrl": "https://github.com/godsurajit/super-souvik-mario-updates/releases/download/v2.2.0/Super-Souvik-Mario-v2.2.0.apk",
+  "fileSizeBytes": 13757603,
+  "sha256": "c574a57de1326759f9a8126747a1885cf265d749d091953586bd0b54d40c034d",
   "signerCertificateSha256": "8370ab94e7c6a7d96abbfab96e28c15eba2818772dd91ca599334659d55456af",
   "publishedAt": "2026-12-28"
 }
