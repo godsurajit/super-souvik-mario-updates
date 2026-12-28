@@ -1,24 +1,21 @@
 {
   "packageName": "com.souvik.mario",
-  "versionCode": 2,
-  "versionName": "2.0.0",
+  "versionCode": 3,
+  "versionName": "2.1.0",
   "channel": "stable",
   "mandatory": false,
   "minSupportedVersionCode": 1,
   "releaseNotes": [
-    "12-stage WB-31 Contai & Bengal campaign with shuffled biome pool",
-    "Hybrid handcrafted-chunk maps with verified transitions and secrets",
-    "Fixed-step 60Hz physics, variable jump, coyote time, jump buffer, and 5 platform types",
-    "Unified Attack / Defense / Movement ability slots and EncounterRules",
-    "3-Phase Boss Dimma (stages 3, 6, 9, 12), Mom & Dad escape, and New Game Plus",
-    "Wallet + Bank Rupee economy, checkpoints, souvenirs, medals, and offline achievements",
-    "Touch, Keyboard, and Bluetooth Gamepad support + 4-channel Audio Mixer",
-    "Practice Mode (7 drills) and atomic CRC32 backed-up save persistence",
-    "Free GitHub Pages HTTPS updater with SHA-256 and signing certificate verification"
+    "Articulated cartoon human character rigs (neck, torso, elbows, hands, knees, shoes) with 15 animation states",
+    "Redesigned hanging Lebu-Lonka hazard (yellow lemon, red chillies, black thread, overhead wire, gentle sway)",
+    "New 10-state SuvenduController + generic StuckDetector (fixes stuck parachute, wall stall & repeat captures)",
+    "Explicit v2 vehicle rule: keeps stage unchanged, resets to stage start, rerolls biome, 20% wallet penalty",
+    "Editable Birthday Calendar with leap-year Feb 29 safety, zero-cost Preview, and safe Reset Defaults",
+    "Futuristic 2090 dark obsidian/cyan/violet/amber UI + Reduced Motion + hidden Developer Diagnostics"
   ],
-  "apkUrl": "https://github.com/godsurajit/super-souvik-mario-updates/releases/download/v2.0.0/Super-Souvik-Mario-v2.0.0.apk",
-  "fileSizeBytes": 13763293,
-  "sha256": "2d913df48a49898417d712fbbaca3a442fa03519200d8b439e4c777d29dc45d3",
+  "apkUrl": "https://github.com/godsurajit/super-souvik-mario-updates/releases/download/v2.1.0/Super-Souvik-Mario-v2.1.0.apk",
+  "fileSizeBytes": 13757051,
+  "sha256": "616ea340ffce4920b7f20a586f57698907b78d28f55f4e6daa5372cb5669e52c",
   "signerCertificateSha256": "8370ab94e7c6a7d96abbfab96e28c15eba2818772dd91ca599334659d55456af",
   "publishedAt": "2026-12-28"
 }
